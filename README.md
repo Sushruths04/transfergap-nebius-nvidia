@@ -2,7 +2,20 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/MuJoCo-111111?style=for-the-badge" alt="MuJoCo"> <img src="https://img.shields.io/badge/NVIDIA%20Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron"> <img src="https://img.shields.io/badge/NVIDIA%20Cosmos-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Cosmos"> <img src="https://img.shields.io/badge/Nebius-052B42?style=for-the-badge" alt="Nebius"></p>
 
-<p align="center"><img src="transfergap/results/matched_three_embodiments/matched_three_embodiments.png" width="80%" alt="The same task on three robot bodies"><br><sub>The same task on three robot bodies</sub></p>
+<p align="center">
+<img src="docs/media/transfergap-nebius-nvidia.webp" width="90%" alt="The same task on four robot bodies" title="The same task on four robot bodies">
+<img src="transfergap/results/matched_three_embodiments/matched_three_embodiments.png" width="90%" alt="Measured results" title="Measured results">
+<br><sub>The same task on four robot bodies · Measured results</sub></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Human demonstration"] --> n1["Retarget"] --> n2["UR5e, UR10e,<br/>mobile arm, G1"] --> n3["Score on held-out seeds"]
+n3 -->|failure trace| n4["Nemotron picks a correction"] --> n2
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4 s
+```
 
 **Copy one human demonstration to several robots, find where it fails, and test whether a targeted fix helps. Simulation only.**
 
