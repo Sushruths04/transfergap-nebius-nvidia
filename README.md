@@ -1,4 +1,4 @@
-<img src="docs/media/header.webp" width="100%" alt="Transfer Gap. Show a task once. Find out why other robots miss it.">
+<img src="docs/media/header.webp" width="100%" alt="TransferGap. One human demonstration, copied to several robot arms in simulation.">
 
 # One demonstration, several robots
 
